@@ -1,7 +1,7 @@
 ## Welcome to the UT4UU-Public wiki!
 
 ### Table of contents
-1. Program description
+1. [Program description](https://github.com/timiimit/UT4UU-Public/wiki#program-description)
 2. Major program features
 3. Installation
 4. FAQ - Frequently Asked Questions
