@@ -9,9 +9,8 @@ Table of contents
       * What is the maximum level you can reach with UT4UU?
       * Do the hubs need to install something as well for this all to work?
       * Will this be detected as cheats?
-
-
-
 5. More info, bug reports, feature requests
+
+
 
 
