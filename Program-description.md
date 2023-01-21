@@ -1,1 +1,0 @@
-UT4UU (UT4 Unofficial Update / UU) is a program which adds some additional features to the UT4 game as we know it. Please note UT4UU is not the same as the Master Sever (MS), they both can function independently. UT4UU however has been known to solve few issues such as; connectivity issues with the new MS, failed game launches using the launcherless shortcut, etc.
