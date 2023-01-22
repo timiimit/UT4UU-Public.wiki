@@ -45,7 +45,7 @@ No. It works everywhere (unless specified otherwise), even in QuickPlay games.
 ### Will this be detected as cheats?
 No. Main creator of anti-cheats in UT4 is actually helping with ideas and UT4UU in general through its development.
 
-### More info, bug reports, feature requests
+## More info, bug reports, feature requests
 For more information join the [discord server](https://discord.gg/2DaCWkK) where you can report bugs, request new features, talk with other UT4UU users, and it's developer.
 
 
