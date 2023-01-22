@@ -2,14 +2,14 @@
 
 ### Table of contents
 1. [Program description](https://github.com/timiimit/UT4UU-Public/wiki#program-description)
-2. Major program features
-3. Installation
-4. FAQ - Frequently Asked Questions
+2. [Major program features](https://github.com/timiimit/UT4UU-Public/wiki#major-program-features)
+3. [Installation](https://github.com/timiimit/UT4UU-Public/wiki#Installation)
+4. [FAQ - Frequently Asked Questions](https://github.com/timiimit/UT4UU-Public/wiki#faq---frequently-asked-questions)
       * Do unlocked cosmetic items show to everyone else online, even those that don't use UT4UU?
       * What is the maximum level you can reach with UT4UU?
       * Do the hubs need to install something as well for this all to work?
       * Will this be detected as cheats?
-5. More info, bug reports, feature requests
+5. [More info, bug reports, feature requests](https://github.com/timiimit/UT4UU-Public/wiki#more-info-bug-reports-feature-requests)
 
 
 
@@ -25,7 +25,8 @@ UT4UU (UT4 Unofficial Update / UU) is a program which adds some additional featu
 * Animate clan name
 * Download pak files much faster
 * Added commands to console
-* Installation
+
+### Installation
 * Join [UT4UU's Discord Server](https://discord.gg/2DaCWkK) [Kindly use the search on discord before asking questions / troubleshooting etc. as your issue might have been discussed already]
 * Open #releases channel
 * Download the latest version
