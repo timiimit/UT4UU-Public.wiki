@@ -1,18 +1,19 @@
 # Welcome to the UT4UU-Public wiki!
 
+
 ## Table of contents
 1. [Program description](https://github.com/timiimit/UT4UU-Public/wiki#program-description)
 2. [Major program features](https://github.com/timiimit/UT4UU-Public/wiki#major-program-features)
 3. [Installation](https://github.com/timiimit/UT4UU-Public/wiki#Installation)
 4. [FAQ - Frequently Asked Questions](https://github.com/timiimit/UT4UU-Public/wiki#faq---frequently-asked-questions)
 5. [More info, bug reports, feature requests](https://github.com/timiimit/UT4UU-Public/wiki#more-info-bug-reports-feature-requests)
+***
 
 
 
 ## Program description
-
 UT4UU (UT4 Unofficial Update / UU) is a program which adds some additional features to the UT4 game as we know it. Please note UT4UU is not the same as the Master Sever (MS), they both can function independently. UT4UU however has been known to solve few issues such as; connectivity issues with the new MS, failed game launches using the launcherless shortcut, etc.
-
+***
 
 ## Major program features
 * Game loads much quicker
@@ -21,6 +22,7 @@ UT4UU (UT4 Unofficial Update / UU) is a program which adds some additional featu
 * Animate clan name
 * Download pak files much faster
 * Added commands to console
+***
 
 ## Installation
 * Join [UT4UU's Discord Server](https://discord.gg/2DaCWkK) [Kindly use the search on discord before asking questions / troubleshooting etc. as your issue might have been discussed already]
@@ -31,6 +33,7 @@ UT4UU (UT4 Unofficial Update / UU) is a program which adds some additional featu
 * Configure options as you please
 * OR
 * Watch Jwells uh huh's video tutorial: https://www.youtube.com/watch?v=rLP9zS-pUSE [This is based on an old version, but gives you decent idea of what UU is all about]
+***
 
 ## FAQ - Frequently Asked Questions
 ### Do unlocked cosmetic items show to everyone else online, even those that don't use UT4UU?
@@ -44,6 +47,7 @@ No. It works everywhere (unless specified otherwise), even in QuickPlay games.
 
 ### Will this be detected as cheats?
 No. Main creator of anti-cheats in UT4 is actually helping with ideas and UT4UU in general through its development.
+***
 
 ## More info, bug reports, feature requests
 For more information join the [discord server](https://discord.gg/2DaCWkK) where you can report bugs, request new features, talk with other UT4UU users, and it's developer.
