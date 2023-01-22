@@ -5,10 +5,6 @@
 2. [Major program features](https://github.com/timiimit/UT4UU-Public/wiki#major-program-features)
 3. [Installation](https://github.com/timiimit/UT4UU-Public/wiki#Installation)
 4. [FAQ - Frequently Asked Questions](https://github.com/timiimit/UT4UU-Public/wiki#faq---frequently-asked-questions)
-      * Do unlocked cosmetic items show to everyone else online, even those that don't use UT4UU?
-      * What is the maximum level you can reach with UT4UU?
-      * Do the hubs need to install something as well for this all to work?
-      * Will this be detected as cheats?
 5. [More info, bug reports, feature requests](https://github.com/timiimit/UT4UU-Public/wiki#more-info-bug-reports-feature-requests)
 
 
